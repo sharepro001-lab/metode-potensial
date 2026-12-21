@@ -1,0 +1,35 @@
+title: "Metode Potensial: Gravitasi dan Magnetik"
+author: "Jurusan Fisika, FST UIN Sunan Gunung Djati Bandung"
+copyright: "2026"
+logo: ""
+only_build_toc_files: true
+execute:
+  execute_notebooks: "off"
+parse:
+  myst_enable_extensions:
+    - dollarmath
+    - amsmath
+    - colon_fence
+    - deflist
+sphinx:
+  config:
+    language: id
+    html_extra_path: ['extra']
+    html_show_copyright: true
+    mathjax_path: tex-svg.js
+    mathjax3_config:
+      tex:
+        tags: ams
+repository:
+  url: https://github.com/sharepro001-lab/metode-potensial
+  path_to_book: book
+  branch: main
+html:
+  use_repository_button: true
+  use_issues_button: false
+  use_download_button: true
+  home_page_in_navbar: true
+  extra_footer: "Bahan ajar Metode Potensial (70303090), 2 SKS, semester VI."
+launch_buttons:
+  notebook_interface: classic
+  colab_url: "https://colab.research.google.com"

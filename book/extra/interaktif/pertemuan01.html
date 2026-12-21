@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metode Potensial Pertemuan 1</title>
+<meta name="claude:search" content="Bahan ajar interaktif kuliah Metode Potensial pertemuan 1 tentang teori medan potensial gravitasi dan magnetik. Pembaca menggeser kedalaman dan massa untuk melihat garis medan, ekuipotensial dan anomali gravitasi berubah, membaca persamaan bernomor dengan keterangan simbol, mencoba superposisi dua massa, lalu menjawab kuis dengan umpan balik langsung. Seperti modul e-learning atau buku ajar digital fisika.">
+<link rel="stylesheet" href="katex/katex.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#14213d,#e8edf7);--mut:light-dark(#5a6478,#a3aec4);--band:#0b1f4b;--blue:light-dark(#2f5597,#7aa2ff);--acc:light-dark(#2e7d32,#7bd389);--line:light-dark(#d9dfeb,#24345e);--panel:light-dark(#f3f6fb,#0e1b40)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;line-height:1.1;margin:0 0 .4em}
+h1{font-size:clamp(30px,4.6vw,50px)}h2{font-size:clamp(24px,3vw,34px);margin-top:.2em}h3{font-size:20px}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+header.band{background:var(--band);color:#fff}
+header p{color:#c9d5f2;margin:.2em 0}
+.scroll{overflow-x:auto;display:flex;gap:18px;white-space:nowrap;padding-top:14px}
+.scroll a{color:#fff;text-decoration:none;border-bottom:2px solid #5d7bd6;padding-bottom:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+svg{display:block;width:100%;height:auto}
+.ctl{display:grid;gap:14px}
+label{font-weight:600;display:flex;justify-content:space-between;gap:10px}
+input[type=range]{width:100%;height:44px;accent-color:var(--blue)}
+.fig{font-size:clamp(34px,5vw,48px);font-family:"Red Hat Display";color:var(--blue);line-height:1}
+.small{font-size:14px;color:var(--mut)}
+section.eq{border-top:1px solid var(--line)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.box{border:2px solid var(--blue);padding:10px 14px;margin:14px 0;overflow-x:auto}
+.ket{background:var(--panel);padding:14px 18px}
+.ket b{color:var(--blue)}
+.ket ul{margin:.3em 0 0;padding-left:1.1em}
+.cite{color:var(--mut);font-size:15px}
+.note{color:var(--acc);font-weight:600}
+button{font:inherit;min-height:44px;padding:8px 14px;border:2px solid var(--blue);background:transparent;color:var(--ink);cursor:pointer;text-align:left;width:100%}
+button:focus-visible,input:focus-visible{outline:3px solid #e0115f;outline-offset:2px}
+.q{margin-bottom:26px}.q .opts{display:grid;gap:8px}
+.ok{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 15%,transparent)}
+.no{border-color:#c62828;background:color-mix(in srgb,#c62828 12%,transparent)}
+.fb{min-height:1.6em;margin-top:6px}
+table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}th{color:var(--blue)}
+footer{background:var(--band);color:#c9d5f2}
+footer a{color:#fff}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<p>Metode Potensial · 70303090 · 2 SKS · Pertemuan 1</p>
+<h1>Medan gravitasi lahir dari potensial</h1>
+<p>Geser massa dan kedalaman benda, lalu lihat bagaimana garis medan, ekuipotensial, dan anomali di permukaan ikut berubah.</p>
+<nav class="scroll"><a href="#simulasi">Simulasi</a><a href="#newton">1.1 Newton</a><a href="#konservatif">1.2–1.3 Konservatif</a><a href="#potensial">1.4 Potensial</a><a href="#superposisi">1.5 Superposisi</a><a href="#laplace">1.6–1.7 Laplace</a><a href="#magnet">1.8–1.9 Magnet</a><a href="#kuis">Kuis</a><a href="#tugas">Tugas</a></nav>
+</div></header>
+
+<section class="band" id="simulasi"><div class="wrap hero">
+<div>
+<svg id="sec" viewBox="0 0 640 420" role="img" aria-label="Penampang massa titik dengan ekuipotensial dan garis medan, serta kurva anomali gz di permukaan"></svg>
+<p class="small">Ilustrasi penampang x–z. Garis putus-putus = ekuipotensial U = −Gm/r; panah biru = garis medan g = −∇U; kurva hijau = anomali g<sub>z</sub> di permukaan.</p>
+</div>
+<div class="ctl">
+<div><label for="m">Massa m <span id="mv"></span></label><input id="m" type="range" min="1" max="50" step="1" value="10"></div>
+<div><label for="d">Kedalaman d <span id="dv"></span></label><input id="d" type="range" min="100" max="1000" step="10" value="400"></div>
+<div><div class="small">Puncak anomali g<sub>z,maks</sub> = Gm/d²</div><div class="fig" id="gmax"></div></div>
+<div><div class="small">Setengah lebar anomali x<sub>½</sub> ≈ 0,766 d</div><div class="fig" id="xh"></div></div>
+<p class="small">Perhatikan: benda makin dalam → anomali makin kecil dan makin lebar. Aturan setengah lebar ini dipakai lagi di Pertemuan 2.</p>
+</div>
+</div></section>
+
+<section class="band eq" id="newton"><div class="wrap">
+<h2>Hukum gravitasi Newton</h2>
+<p>Massa titik <i>m</i> di titik sumber <i>Q</i> menarik setiap titik pengamatan <i>P</i> di sekitarnya dengan percepatan:</p>
+<div class="box" data-tex="\mathbf{g}(P) = -\,\frac{G\,m}{r^{2}}\,\hat{\mathbf{r}} \tag{1.1}"></div>
+<div class="grid2"><div class="ket"><b>Keterangan:</b><ul>
+<li><b>g</b> : percepatan gravitasi di P (m/s²; praktik mGal, 1 mGal = 10⁻⁵ m/s²)</li>
+<li><b>G</b> : konstanta gravitasi, 6,674 × 10⁻¹¹ m³ kg⁻¹ s⁻²</li>
+<li><b>m</b> : massa sumber (kg)</li><li><b>r</b> : jarak Q ke P (m)</li><li><b>r̂</b> : vektor satuan dari Q ke P</li></ul></div>
+<p>Tanda minus berarti <b>g</b> selalu mengarah ke sumber, dan besarnya turun sebanding 1/r². <span class="cite">(Blakely, 1995; Telford dkk., 1990)</span></p></div>
+</div></section>
+
+<section class="band eq" id="konservatif"><div class="wrap">
+<h2>Medan konservatif</h2>
+<p>Kerja memindahkan massa uji dari A ke B tidak bergantung lintasan, sehingga rotasi medan nol dan medan dapat ditulis sebagai gradien sebuah fungsi skalar:</p>
+<div class="box" data-tex="\nabla \times \mathbf{g} = \mathbf{0} \tag{1.2}"></div>
+<div class="box" data-tex="\mathbf{g} = -\,\nabla U \tag{1.3}"></div>
+<div class="grid2"><div class="ket"><b>Keterangan:</b><ul>
+<li><b>∇×</b> : operator rotasi (curl), m⁻¹</li><li><b>∇</b> : operator gradien (∂/∂x, ∂/∂y, ∂/∂z), m⁻¹</li><li><b>U</b> : potensial gravitasi (J/kg = m²/s²)</li></ul></div>
+<p>Medan vektor tiga komponen cukup diwakili satu fungsi skalar U. Konvensi mata kuliah: <b>g</b> = −∇U; Blakely memakai tanda sebaliknya (U positif, <b>g</b> = ∇U), hasil <b>g</b> sama asal konsisten. <span class="cite">(Blakely, 1995)</span></p></div>
+</div></section>
+
+<section class="band eq" id="potensial"><div class="wrap">
+<h2>Potensial gravitasi</h2>
+<p>Potensial di titik <i>P</i> adalah jumlah sumbangan seluruh elemen massa <i>dV</i> di dalam benda:</p>
+<div class="box" data-tex="U(P) = -\,G \int_{V} \frac{\rho(Q)}{r}\, dV \tag{1.4}"></div>
+<div class="grid2"><div class="ket"><b>Keterangan:</b><ul>
+<li><b>U(P)</b> : potensial gravitasi di P, bernilai negatif (J/kg)</li><li><b>ρ(Q)</b> : densitas di titik sumber Q (kg/m³)</li>
+<li><b>r</b> : jarak elemen dV ke P (m)</li><li><b>dV, V</b> : elemen volume dan volume benda (m³)</li></ul></div>
+<p>Sebaran densitas ρ cukup untuk menghitung U; <b>g</b> lalu diperoleh dari Pers. (1.3). <span class="cite">(Blakely, 1995; Hinze dkk., 2013)</span></p></div>
+</div></section>
+
+<section class="band eq" id="superposisi"><div class="wrap">
+<h2>Superposisi</h2>
+<p>Karena U besaran skalar, potensial dari banyak benda di titik <i>P</i> cukup dijumlahkan:</p>
+<div class="box" data-tex="U(P) = \sum_{i=1}^{n} U_i(P) \tag{1.5}"></div>
+<div class="grid2">
+<div><svg id="sup" viewBox="0 0 640 300" role="img" aria-label="Kurva anomali gz dua massa dan jumlahnya"></svg>
+<p class="small">Ilustrasi: kurva abu-abu = anomali tiap massa, kurva biru = jumlahnya.</p></div>
+<div class="ctl">
+<div><label for="x2">Posisi massa 2 <span id="x2v"></span></label><input id="x2" type="range" min="-1500" max="1500" step="50" value="500"></div>
+<div><label for="d2">Kedalaman massa 2 <span id="d2v"></span></label><input id="d2" type="range" min="100" max="1000" step="10" value="600"></div>
+<div class="ket"><b>Keterangan:</b><ul><li><b>Uᵢ(P)</b> : potensial benda ke-i di P (m²/s²)</li><li><b>n</b> : jumlah benda atau elemen sumber</li></ul></div>
+<p>Dari kurva total saja sulit menebak ada berapa benda. Prinsip ini juga dasar pemodelan benda rumit sebagai ribuan prisma (Pertemuan 14). <span class="cite">(Blakely, 1995)</span></p>
+</div></div>
+</div></section>
+
+<section class="band eq" id="laplace"><div class="wrap">
+<h2>Persamaan Poisson dan Laplace</h2>
+<p>Teorema Gauss dalam bentuk diferensial memberi dua persamaan untuk potensial, di dalam dan di luar massa:</p>
+<div class="box" data-tex="\nabla^{2} U = 4\pi G \rho \qquad \text{(di dalam massa)} \tag{1.6}"></div>
+<div class="box" data-tex="\nabla^{2} U = 0 \qquad \text{(di luar massa)} \tag{1.7}"></div>
+<div class="grid2"><div class="ket"><b>Keterangan:</b><ul>
+<li><b>∇²</b> : operator Laplace, ∂²/∂x² + ∂²/∂y² + ∂²/∂z² (m⁻²)</li><li><b>ρ</b> : densitas di titik yang ditinjau (kg/m³)</li><li><b>G</b> : konstanta gravitasi (m³ kg⁻¹ s⁻²)</li></ul></div>
+<div><p>Alat ukur selalu berada di luar sumber, jadi <span class="note">data yang kita olah memenuhi Pers. (1.7)</span>. Tiga akibatnya dipakai sepanjang semester: <span class="cite">(Blakely, 1995)</span></p>
+<table class="stack"><thead><tr><th>Akibat</th><th>Artinya</th><th>Pertemuan</th></tr></thead><tbody>
+<tr><td>Kontinuasi</td><td>Medan di satu ketinggian menentukan medan di ketinggian lain</td><td>11–12</td></tr>
+<tr><td>Sumber ekuivalen</td><td>Medan dapat diwakili lapisan sumber semu</td><td>11</td></tr>
+<tr><td>Ketidakunikan</td><td>Banyak sebaran massa memberi medan luar yang sama</td><td>4, 14</td></tr></tbody></table></div></div>
+</div></section>
+
+<section class="band eq" id="magnet"><div class="wrap">
+<h2>Potensial magnet</h2>
+<p>Di luar sumber, medan magnet anomali juga konservatif dan diturunkan dari potensial skalar <i>V</i>:</p>
+<div class="box" data-tex="\mathbf{B} = -\,\nabla V \tag{1.8}"></div>
+<div class="box" data-tex="\nabla^{2} V = 0 \tag{1.9}"></div>
+<div class="grid2"><div class="ket"><b>Keterangan:</b><ul><li><b>B</b> : induksi magnet anomali (T; praktik nT)</li><li><b>V</b> : potensial skalar magnet (T·m)</li></ul></div>
+<p>Matematikanya sama dengan gravitasi; bedanya, <span class="note">sumber magnet adalah dipol, bukan monopol</span>. Hubungan lengkap U dan V dari benda yang sama (relasi Poisson) dibahas di Pertemuan 7. <span class="cite">(Blakely, 1995)</span></p></div>
+</div></section>
+
+<section class="band eq" id="kuis"><div class="wrap">
+<h2>Kuis formatif</h2>
+<p class="small">Tidak dinilai. Pilih satu jawaban; umpan balik muncul langsung.</p>
+<div id="quiz"></div>
+</div></section>
+
+<section class="band eq" id="tugas"><div class="wrap">
+<h2>Tugas sebelum Pertemuan 2</h2>
+<table class="stack"><thead><tr><th>Tugas</th><th>Bentuk</th><th>Bukti</th></tr></thead><tbody>
+<tr><td>Notebook 00 (halo Colab)</td><td>Individu</td><td>Plot garis medan massa titik dan SEMUA CEK LULUS</td></tr>
+<tr><td>Latihan teori</td><td>Individu</td><td>Tunjukkan ∇²(−Gm/r) = 0 untuk r ≠ 0, plus satu paragraf</td></tr>
+<tr><td>Identitas kelompok</td><td>Kelompok</td><td>Nama, peran tiap anggota, minat topik</td></tr>
+<tr><td>Judul sementara</td><td>Kelompok</td><td>Satu judul kerja untuk artikel</td></tr></tbody></table>
+</div></section>
+
+<footer class="band"><div class="wrap">
+<p>Rujukan: Blakely, R. J. (1995). <i>Potential Theory in Gravity and Magnetic Applications</i>. Cambridge University Press. · Hinze, W. J., von Frese, R. R. B., &amp; Saad, A. H. (2013). <i>Gravity and Magnetic Exploration</i>. Cambridge University Press. · Telford, W. M., Geldart, L. P., &amp; Sheriff, R. E. (1990). <i>Applied Geophysics</i> (2nd ed.). Cambridge University Press.</p>
+<p>Jurusan Fisika, Fakultas Sains dan Teknologi, UIN Sunan Gunung Djati Bandung</p>
+</div></footer>
+
+<script src="katex/katex.min.js"></script>
+<script>
+{
+const G=6.674e-11, NS="http://www.w3.org/2000/svg";
+const $=id=>document.getElementById(id);
+const fmt=(v,n=2)=>v.toLocaleString("id-ID",{maximumFractionDigits:n,minimumFractionDigits:n});
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+document.querySelectorAll("[data-tex]").forEach(el=>{
+  try{katex.render(el.dataset.tex,el,{displayMode:true,throwOnError:false})}catch(e){el.textContent=el.dataset.tex}
+});
+
+function gz(m,x0,d,x){return G*m*d/((x-x0)**2+d**2)**1.5*1e5}
+
+function drawSec(){
+  const m=+$("m").value*1e9, d=+$("d").value, svg=$("sec");
+  $("mv").textContent=fmt(m/1e9,0)+" × 10⁹ kg"; $("dv").textContent=d+" m";
+  $("gmax").textContent=fmt(G*m/d**2*1e5,3)+" mGal"; $("xh").textContent=fmt(0.766*d,0)+" m";
+  const W=640, X=x=>W/2+x*W/3000, top=150, Z=z=>top+z*(420-top-10)/1100;
+  let h="";
+  const xs=[]; for(let x=-1500;x<=1500;x+=20) xs.push(x);
+  const ys=xs.map(x=>gz(m,0,d,x)), ymax=Math.max(...ys), gy=v=>132-v/ymax*105;
+  h+=`<text x="10" y="18" font-size="14" fill="${css('--mut')}">g_z di permukaan (mGal)</text>`;
+  h+=`<polyline fill="none" stroke="${css('--acc')}" stroke-width="3" points="${xs.map((x,i)=>X(x)+','+gy(ys[i])).join(' ')}"/>`;
+  h+=`<line x1="0" x2="${W}" y1="${top}" y2="${top}" stroke="${css('--ink')}" stroke-width="2"/><text x="${W-8}" y="${top-6}" text-anchor="end" font-size="14" fill="${css('--mut')}">permukaan z = 0</text>`;
+  const cx=X(0), cz=Z(d);
+  [0.2,0.45,0.8,1.3].forEach(k=>{const r=d*k; h+=`<ellipse cx="${cx}" cy="${cz}" rx="${r*W/3000}" ry="${r*(420-top-10)/1100}" fill="none" stroke="${css('--mut')}" stroke-dasharray="5 5"/>`});
+  for(let k=0;k<16;k++){const t=2*Math.PI*k/16, R=1400;
+    const x1=cx+Math.cos(t)*R*W/3000, y1=cz+Math.sin(t)*R*(420-top-10)/1100, x2=cx+Math.cos(t)*36, y2=cz+Math.sin(t)*36;
+    h+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${css('--blue')}" stroke-width="1.6" marker-end="url(#ar)"/>`}
+  h=`<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="${css('--blue')}"/></marker><clipPath id="cl"><rect x="0" y="${top}" width="${W}" height="${420-top}"/></clipPath></defs>`+h;
+  svg.innerHTML=h+`<circle cx="${cx}" cy="${cz}" r="14" fill="${css('--blue')}"/><text x="${cx}" y="${cz+5}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">m</text><text x="${cx+22}" y="${cz-16}" font-size="14" fill="${css('--ink')}">d = ${d} m</text>`;
+  svg.querySelectorAll("ellipse,line[marker-end]").forEach(e=>e.setAttribute("clip-path","url(#cl)"));
+}
+
+function drawSup(){
+  const x2=+$("x2").value, d2=+$("d2").value, svg=$("sup");
+  $("x2v").textContent=x2+" m"; $("d2v").textContent=d2+" m";
+  const W=640,H=300,X=x=>40+(x+2000)*(W-50)/4000;
+  const xs=[];for(let x=-2000;x<=2000;x+=20)xs.push(x);
+  const a=xs.map(x=>gz(2e10,-400,300,x)), b=xs.map(x=>gz(1e10,x2,d2,x)), t=a.map((v,i)=>v+b[i]);
+  const mx=Math.max(...t)*1.1, Y=v=>H-35-v/mx*(H-60);
+  const pl=(arr,c,w,da)=>`<polyline fill="none" stroke="${c}" stroke-width="${w}" ${da?'stroke-dasharray="6 5"':''} points="${xs.map((x,i)=>X(x)+','+Y(arr[i])).join(' ')}"/>`;
+  let h=`<line x1="40" x2="${W-10}" y1="${H-35}" y2="${H-35}" stroke="${css('--mut')}"/>`;
+  [-2000,-1000,0,1000,2000].forEach(v=>h+=`<text x="${X(v)}" y="${H-14}" text-anchor="middle" font-size="13" fill="${css('--mut')}">${v}</text>`);
+  h+=`<text x="${W-10}" y="${H-2}" text-anchor="end" font-size="13" fill="${css('--mut')}">x (m)</text><text x="44" y="16" font-size="13" fill="${css('--mut')}">g_z (mGal), puncak total ${fmt(Math.max(...t),2)}</text>`;
+  h+=pl(a,css('--mut'),2,1)+pl(b,css('--mut'),2,1)+pl(t,css('--blue'),3.5,0);
+  svg.innerHTML=h;
+}
+
+const Q=[
+ {q:"Mengapa medan gravitasi boleh ditulis sebagai gradien potensial?",o:["Karena medannya konservatif: ∇ × g = 0","Karena medannya selalu vertikal","Karena densitas batuan seragam"],a:0,f:"Kerja tidak bergantung lintasan, jadi rotasi medan nol dan g = −∇U (Pers. 1.2–1.3)."},
+ {q:"Persamaan apa yang dipenuhi potensial di titik ukur, di luar sumber?",o:["Poisson, ∇²U = 4πGρ","Laplace, ∇²U = 0","Hukum Newton saja"],a:1,f:"Alat ukur selalu di luar massa, jadi ∇²U = 0 (Pers. 1.7). Akibatnya: kontinuasi, sumber ekuivalen, ketidakunikan."},
+ {q:"Sebuah benda dipindah lebih dalam dengan massa tetap. Apa yang terjadi pada anomali g_z?",o:["Lebih besar dan lebih sempit","Lebih kecil dan lebih lebar","Tidak berubah"],a:1,f:"Puncak Gm/d² turun, setengah lebar ≈ 0,766 d naik. Coba di simulasi di atas."},
+ {q:"Apa beda utama sumber anomali gravitasi dan magnetik?",o:["Gravitasi monopol (massa), magnetik dipol","Keduanya dipol","Gravitasi dipol, magnetik monopol"],a:0,f:"Matematika potensialnya sama, tetapi sumber magnet adalah dipol sehingga bentuk anomalinya bergantung inklinasi."}
+];
+$("quiz").innerHTML=Q.map((x,i)=>`<div class="q"><h3>${i+1}. ${x.q}</h3><div class="opts">${x.o.map((o,j)=>`<button id="q${i}o${j}" data-i="${i}" data-j="${j}">${o}</button>`).join("")}</div><div class="fb" id="fb${i}" aria-live="polite"></div></div>`).join("");
+$("quiz").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const i=+b.dataset.i,j=+b.dataset.j,x=Q[i];
+  document.querySelectorAll(`[data-i="${i}"]`).forEach(k=>k.classList.remove("ok","no"));
+  b.classList.add(j===x.a?"ok":"no");$("fb"+i).textContent=(j===x.a?"Benar. ":"Belum tepat. ")+x.f});
+
+["m","d"].forEach(id=>$(id).addEventListener("input",drawSec));
+["x2","d2"].forEach(id=>$(id).addEventListener("input",drawSup));
+drawSec();drawSup();
+const mo=new MutationObserver(()=>{drawSec();drawSup()});mo.observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+}
+</script>
+</body>
+</html>
