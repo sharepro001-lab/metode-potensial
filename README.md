@@ -10,8 +10,8 @@ Setiap pertemuan berisi modul (teori, persamaan bernomor, dan sel Python yang me
 
 | Pertemuan | Modul | Notebook |
 | --- | --- | --- |
-| 1 | Gambaran umum, kontrak kuliah, dan pengenalan metode gravitasi | 00 Halo Colab |
-| 2 | Pengenalan metode magnetik | – |
+| 1 | Dasar teori metode gravitasi dan magnetik; persiapan Google Colab | 00 Halo Colab |
+| 2 | Metode magnetik: instrumen, survei, dan penerapan | – |
 | 3 | Teori medan potensial dan medan gravitasi benda sederhana | 01 Gravitasi benda sederhana |
 | 4 | Gravitasi normal dan reduksi data gravitasi | 02 Gravitasi normal dan koreksi |
 | 7 | Relasi Poisson, ketidakunikan, dan bedah artikel | 03 Densitas dan ketidakunikan |

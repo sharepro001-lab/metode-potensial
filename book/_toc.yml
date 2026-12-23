@@ -3,6 +3,7 @@ root: intro
 parts:
   - caption: Pengantar
     chapters:
+      - file: kontrak
       - file: pertemuan01
         sections:
           - file: notebooks/00_halo_colab

@@ -10,12 +10,12 @@ Buku digital ini adalah bahan ajar mata kuliah **Metode Potensial** (70303090, 2
 
 ## Isi edisi pratinjau
 
-Urutan bab mengikuti RPS terbaru: pertemuan 1 dan 2 memperkenalkan metode gravitasi dan metode magnetik, lalu teori dibahas mulai pertemuan 3.
+Urutan bab mengikuti RPS terbaru. Pertemuan 1 memberi dasar teori kedua metode secara utuh beserta persiapan Google Colab, pertemuan 2 membahas sisi praktik metode magnetik, lalu teori potensial dibahas mendalam mulai pertemuan 3. Peta semester dan kontrak kuliah ada di halaman Gambaran umum dan kontrak kuliah.
 
 | Pertemuan | Modul | Notebook |
 |---|---|---|
-| 1 | Gambaran umum, kontrak kuliah, dan pengenalan metode gravitasi | 00 Halo Colab (persiapan lingkungan) |
-| 2 | Pengenalan metode magnetik dan perbandingannya dengan gravitasi | – |
+| 1 | Dasar teori metode gravitasi dan magnetik; persiapan Google Colab | 00 Halo Colab (persiapan lingkungan) |
+| 2 | Metode magnetik: instrumen, survei, dan penerapan | – |
 | 3 | Teori medan potensial dan medan gravitasi benda sederhana (dengan simulasi interaktif) | 01 Gravitasi benda sederhana (Latihan 1) |
 | 4 | Gravitasi normal dan reduksi data gravitasi | 02 Gravitasi normal dan koreksi (Latihan 2) |
 | 7 | Relasi Poisson, ketidakunikan, dan bedah artikel | 03 Densitas dan ketidakunikan |
