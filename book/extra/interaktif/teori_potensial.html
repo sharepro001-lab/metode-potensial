@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Metode Potensial Pertemuan 1</title>
-<meta name="claude:search" content="Bahan ajar interaktif kuliah Metode Potensial pertemuan 1 tentang teori medan potensial gravitasi dan magnetik. Pembaca menggeser kedalaman dan massa untuk melihat garis medan, ekuipotensial dan anomali gravitasi berubah, membaca persamaan bernomor dengan keterangan simbol, mencoba superposisi dua massa, lalu menjawab kuis dengan umpan balik langsung. Seperti modul e-learning atau buku ajar digital fisika.">
+<title>Metode Potensial Pertemuan 3: teori medan potensial</title>
+<meta name="claude:search" content="Bahan ajar interaktif kuliah Metode Potensial pertemuan 3 tentang teori medan potensial gravitasi dan magnetik. Pembaca menggeser kedalaman dan massa untuk melihat garis medan, ekuipotensial dan anomali gravitasi berubah, membaca persamaan bernomor dengan keterangan simbol, mencoba superposisi dua massa, lalu menjawab kuis dengan umpan balik langsung. Seperti modul e-learning atau buku ajar digital fisika.">
 <link rel="stylesheet" href="katex/katex.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;600&display=swap">
@@ -21,7 +21,7 @@ h1{font-size:clamp(30px,4.6vw,50px)}h2{font-size:clamp(24px,3vw,34px);margin-top
 header.band{background:var(--band);color:#fff}
 header p{color:#c9d5f2;margin:.2em 0}
 .scroll{overflow-x:auto;display:flex;gap:18px;white-space:nowrap;padding-top:14px}
-.scroll a{color:#fff;text-decoration:none;border-bottom:2px solid #5d7bd6;padding-bottom:2px}
+.scroll a{flex:none;color:#fff;text-decoration:none;border-bottom:2px solid #5d7bd6;padding-bottom:2px}
 .hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
 @media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
 svg{display:block;width:100%;height:auto}
@@ -55,10 +55,10 @@ footer a{color:#fff}
 </head>
 <body>
 <header class="band"><div class="wrap">
-<p>Metode Potensial · 70303090 · 2 SKS · Pertemuan 1</p>
+<p>Metode Potensial · 70303090 · 2 SKS · Pertemuan 3</p>
 <h1>Medan gravitasi lahir dari potensial</h1>
 <p>Geser massa dan kedalaman benda, lalu lihat bagaimana garis medan, ekuipotensial, dan anomali di permukaan ikut berubah.</p>
-<nav class="scroll"><a href="#simulasi">Simulasi</a><a href="#newton">1.1 Newton</a><a href="#konservatif">1.2–1.3 Konservatif</a><a href="#potensial">1.4 Potensial</a><a href="#superposisi">1.5 Superposisi</a><a href="#laplace">1.6–1.7 Laplace</a><a href="#magnet">1.8–1.9 Magnet</a><a href="#kuis">Kuis</a><a href="#tugas">Tugas</a></nav>
+<nav class="scroll"><a href="#simulasi">Simulasi</a><a href="#newton">3.1 Newton</a><a href="#konservatif">3.2–3.3 Konservatif</a><a href="#potensial">3.4 Potensial</a><a href="#superposisi">3.5 Superposisi</a><a href="#laplace">3.6–3.7 Laplace</a><a href="#magnet">7.1–7.2 Magnet</a><a href="#kuis">Kuis</a><a href="#tugas">Tugas</a></nav>
 </div></header>
 
 <section class="band" id="simulasi"><div class="wrap hero">
@@ -71,14 +71,14 @@ footer a{color:#fff}
 <div><label for="d">Kedalaman d <span id="dv"></span></label><input id="d" type="range" min="100" max="1000" step="10" value="400"></div>
 <div><div class="small">Puncak anomali g<sub>z,maks</sub> = Gm/d²</div><div class="fig" id="gmax"></div></div>
 <div><div class="small">Setengah lebar anomali x<sub>½</sub> ≈ 0,766 d</div><div class="fig" id="xh"></div></div>
-<p class="small">Perhatikan: benda makin dalam → anomali makin kecil dan makin lebar. Aturan setengah lebar ini dipakai lagi di Pertemuan 2.</p>
+<p class="small">Perhatikan: benda makin dalam → anomali makin kecil dan makin lebar. Aturan setengah lebar ini dipakai lagi di bagian B Pertemuan 3.</p>
 </div>
 </div></section>
 
 <section class="band eq" id="newton"><div class="wrap">
 <h2>Hukum gravitasi Newton</h2>
 <p>Massa titik <i>m</i> di titik sumber <i>Q</i> menarik setiap titik pengamatan <i>P</i> di sekitarnya dengan percepatan:</p>
-<div class="box" data-tex="\mathbf{g}(P) = -\,\frac{G\,m}{r^{2}}\,\hat{\mathbf{r}} \tag{1.1}"></div>
+<div class="box" data-tex="\mathbf{g}(P) = -\,\frac{G\,m}{r^{2}}\,\hat{\mathbf{r}} \tag{3.1}"></div>
 <div class="grid2"><div class="ket"><b>Keterangan:</b><ul>
 <li><b>g</b> : percepatan gravitasi di P (m/s²; praktik mGal, 1 mGal = 10⁻⁵ m/s²)</li>
 <li><b>G</b> : konstanta gravitasi, 6,674 × 10⁻¹¹ m³ kg⁻¹ s⁻²</li>
@@ -89,8 +89,8 @@ footer a{color:#fff}
 <section class="band eq" id="konservatif"><div class="wrap">
 <h2>Medan konservatif</h2>
 <p>Kerja memindahkan massa uji dari A ke B tidak bergantung lintasan, sehingga rotasi medan nol dan medan dapat ditulis sebagai gradien sebuah fungsi skalar:</p>
-<div class="box" data-tex="\nabla \times \mathbf{g} = \mathbf{0} \tag{1.2}"></div>
-<div class="box" data-tex="\mathbf{g} = -\,\nabla U \tag{1.3}"></div>
+<div class="box" data-tex="\nabla \times \mathbf{g} = \mathbf{0} \tag{3.2}"></div>
+<div class="box" data-tex="\mathbf{g} = -\,\nabla U \tag{3.3}"></div>
 <div class="grid2"><div class="ket"><b>Keterangan:</b><ul>
 <li><b>∇×</b> : operator rotasi (curl), m⁻¹</li><li><b>∇</b> : operator gradien (∂/∂x, ∂/∂y, ∂/∂z), m⁻¹</li><li><b>U</b> : potensial gravitasi (J/kg = m²/s²)</li></ul></div>
 <p>Medan vektor tiga komponen cukup diwakili satu fungsi skalar U. Konvensi mata kuliah: <b>g</b> = −∇U; Blakely memakai tanda sebaliknya (U positif, <b>g</b> = ∇U), hasil <b>g</b> sama asal konsisten. <span class="cite">(Blakely, 1995)</span></p></div>
@@ -99,17 +99,17 @@ footer a{color:#fff}
 <section class="band eq" id="potensial"><div class="wrap">
 <h2>Potensial gravitasi</h2>
 <p>Potensial di titik <i>P</i> adalah jumlah sumbangan seluruh elemen massa <i>dV</i> di dalam benda:</p>
-<div class="box" data-tex="U(P) = -\,G \int_{V} \frac{\rho(Q)}{r}\, dV \tag{1.4}"></div>
+<div class="box" data-tex="U(P) = -\,G \int_{V} \frac{\rho(Q)}{r}\, dV \tag{3.4}"></div>
 <div class="grid2"><div class="ket"><b>Keterangan:</b><ul>
 <li><b>U(P)</b> : potensial gravitasi di P, bernilai negatif (J/kg)</li><li><b>ρ(Q)</b> : densitas di titik sumber Q (kg/m³)</li>
 <li><b>r</b> : jarak elemen dV ke P (m)</li><li><b>dV, V</b> : elemen volume dan volume benda (m³)</li></ul></div>
-<p>Sebaran densitas ρ cukup untuk menghitung U; <b>g</b> lalu diperoleh dari Pers. (1.3). <span class="cite">(Blakely, 1995; Hinze dkk., 2013)</span></p></div>
+<p>Sebaran densitas ρ cukup untuk menghitung U; <b>g</b> lalu diperoleh dari Pers. (3.3). <span class="cite">(Blakely, 1995; Hinze dkk., 2013)</span></p></div>
 </div></section>
 
 <section class="band eq" id="superposisi"><div class="wrap">
 <h2>Superposisi</h2>
 <p>Karena U besaran skalar, potensial dari banyak benda di titik <i>P</i> cukup dijumlahkan:</p>
-<div class="box" data-tex="U(P) = \sum_{i=1}^{n} U_i(P) \tag{1.5}"></div>
+<div class="box" data-tex="U(P) = \sum_{i=1}^{n} U_i(P) \tag{3.5}"></div>
 <div class="grid2">
 <div><svg id="sup" viewBox="0 0 640 300" role="img" aria-label="Kurva anomali gz dua massa dan jumlahnya"></svg>
 <p class="small">Ilustrasi: kurva abu-abu = anomali tiap massa, kurva biru = jumlahnya.</p></div>
@@ -124,11 +124,11 @@ footer a{color:#fff}
 <section class="band eq" id="laplace"><div class="wrap">
 <h2>Persamaan Poisson dan Laplace</h2>
 <p>Teorema Gauss dalam bentuk diferensial memberi dua persamaan untuk potensial, di dalam dan di luar massa:</p>
-<div class="box" data-tex="\nabla^{2} U = 4\pi G \rho \qquad \text{(di dalam massa)} \tag{1.6}"></div>
-<div class="box" data-tex="\nabla^{2} U = 0 \qquad \text{(di luar massa)} \tag{1.7}"></div>
+<div class="box" data-tex="\nabla^{2} U = 4\pi G \rho \qquad \text{(di dalam massa)} \tag{3.6}"></div>
+<div class="box" data-tex="\nabla^{2} U = 0 \qquad \text{(di luar massa)} \tag{3.7}"></div>
 <div class="grid2"><div class="ket"><b>Keterangan:</b><ul>
 <li><b>∇²</b> : operator Laplace, ∂²/∂x² + ∂²/∂y² + ∂²/∂z² (m⁻²)</li><li><b>ρ</b> : densitas di titik yang ditinjau (kg/m³)</li><li><b>G</b> : konstanta gravitasi (m³ kg⁻¹ s⁻²)</li></ul></div>
-<div><p>Alat ukur selalu berada di luar sumber, jadi <span class="note">data yang kita olah memenuhi Pers. (1.7)</span>. Tiga akibatnya dipakai sepanjang semester: <span class="cite">(Blakely, 1995)</span></p>
+<div><p>Alat ukur selalu berada di luar sumber, jadi <span class="note">data yang kita olah memenuhi Pers. (3.7)</span>. Tiga akibatnya dipakai sepanjang semester: <span class="cite">(Blakely, 1995)</span></p>
 <table class="stack"><thead><tr><th>Akibat</th><th>Artinya</th><th>Pertemuan</th></tr></thead><tbody>
 <tr><td>Kontinuasi</td><td>Medan di satu ketinggian menentukan medan di ketinggian lain</td><td>11–12</td></tr>
 <tr><td>Sumber ekuivalen</td><td>Medan dapat diwakili lapisan sumber semu</td><td>11</td></tr>
@@ -138,8 +138,8 @@ footer a{color:#fff}
 <section class="band eq" id="magnet"><div class="wrap">
 <h2>Potensial magnet</h2>
 <p>Di luar sumber, medan magnet anomali juga konservatif dan diturunkan dari potensial skalar <i>V</i>:</p>
-<div class="box" data-tex="\mathbf{B} = -\,\nabla V \tag{1.8}"></div>
-<div class="box" data-tex="\nabla^{2} V = 0 \tag{1.9}"></div>
+<div class="box" data-tex="\mathbf{B} = -\,\nabla V \tag{7.1}"></div>
+<div class="box" data-tex="\nabla^{2} V = 0 \tag{7.2}"></div>
 <div class="grid2"><div class="ket"><b>Keterangan:</b><ul><li><b>B</b> : induksi magnet anomali (T; praktik nT)</li><li><b>V</b> : potensial skalar magnet (T·m)</li></ul></div>
 <p>Matematikanya sama dengan gravitasi; bedanya, <span class="note">sumber magnet adalah dipol, bukan monopol</span>. Hubungan lengkap U dan V dari benda yang sama (relasi Poisson) dibahas di Pertemuan 7. <span class="cite">(Blakely, 1995)</span></p></div>
 </div></section>
@@ -151,12 +151,11 @@ footer a{color:#fff}
 </div></section>
 
 <section class="band eq" id="tugas"><div class="wrap">
-<h2>Tugas sebelum Pertemuan 2</h2>
+<h2>Tugas sebelum Pertemuan 4</h2>
 <table class="stack"><thead><tr><th>Tugas</th><th>Bentuk</th><th>Bukti</th></tr></thead><tbody>
-<tr><td>Notebook 00 (halo Colab)</td><td>Individu</td><td>Plot garis medan massa titik dan SEMUA CEK LULUS</td></tr>
+<tr><td>Latihan 1 (Notebook 01)</td><td>Individu</td><td>Latihan1_NIM.ipynb yang jalan dari awal</td></tr>
 <tr><td>Latihan teori</td><td>Individu</td><td>Tunjukkan ∇²(−Gm/r) = 0 untuk r ≠ 0, plus satu paragraf</td></tr>
-<tr><td>Identitas kelompok</td><td>Kelompok</td><td>Nama, peran tiap anggota, minat topik</td></tr>
-<tr><td>Judul sementara</td><td>Kelompok</td><td>Satu judul kerja untuk artikel</td></tr></tbody></table>
+<tr><td>Paragraf Dasar Teori</td><td>Kelompok</td><td>100–150 kata tentang medan gravitasi dan persamaan Laplace</td></tr></tbody></table>
 </div></section>
 
 <footer class="band"><div class="wrap">

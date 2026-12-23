@@ -5,16 +5,19 @@ parts:
     chapters:
       - file: pertemuan01
         sections:
-          - file: interaktif01
           - file: notebooks/00_halo_colab
+      - file: pertemuan02
   - caption: Blok Gravitasi
     chapters:
-      - file: pertemuan02
-        sections:
-          - file: notebooks/01_gravitasi_benda_sederhana
       - file: pertemuan03
         sections:
-          - file: notebooks/02_gravitasi_normal_dan_koreksi
+          - file: interaktif03
+          - file: notebooks/01_gravitasi_benda_sederhana
       - file: pertemuan04
+        sections:
+          - file: notebooks/02_gravitasi_normal_dan_koreksi
+  - caption: Gabungan
+    chapters:
+      - file: pertemuan07
         sections:
           - file: notebooks/03_densitas_dan_ketidakunikan

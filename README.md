@@ -10,10 +10,13 @@ Setiap pertemuan berisi modul (teori, persamaan bernomor, dan sel Python yang me
 
 | Pertemuan | Modul | Notebook |
 | --- | --- | --- |
-| 1 | Gambaran umum perkuliahan dan teori medan potensial | 00 Halo Colab |
-| 2 | Medan gravitasi benda sederhana | 01 Gravitasi benda sederhana |
-| 3 | Bentuk bumi, gravitasi normal, dan koreksi gravitasi | 02 Gravitasi normal dan koreksi |
-| 4 | Densitas batuan, ketidakunikan, dan bedah artikel | 03 Densitas dan ketidakunikan |
+| 1 | Gambaran umum, kontrak kuliah, dan pengenalan metode gravitasi | 00 Halo Colab |
+| 2 | Pengenalan metode magnetik | – |
+| 3 | Teori medan potensial dan medan gravitasi benda sederhana | 01 Gravitasi benda sederhana |
+| 4 | Gravitasi normal dan reduksi data gravitasi | 02 Gravitasi normal dan koreksi |
+| 7 | Relasi Poisson, ketidakunikan, dan bedah artikel | 03 Densitas dan ketidakunikan |
+
+Susunan sebelum perubahan urutan minggu 1–7 disimpan di cabang `urutan-lama`.
 
 ## Struktur repositori
 
